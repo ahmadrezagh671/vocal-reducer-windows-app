@@ -1,0 +1,16 @@
+# Created by setup or while running
+env/
+runtime/
+data/
+logs/
+temp/
+build/
+dist/
+models/*
+ffmpeg/*
+output/*
+!models/.gitkeep
+!ffmpeg/.gitkeep
+!output/.gitkeep
+__pycache__/
+*.pyc

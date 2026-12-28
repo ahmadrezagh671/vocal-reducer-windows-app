@@ -1,0 +1,15 @@
+# Python packages installed into env\ by setup\bootstrap.py (everything except PyTorch/Demucs).
+numpy>=1.26,<2.3
+soundfile>=0.12
+einops
+julius>=0.2.3
+lameenc>=1.2
+openunmix
+dora-search
+pyyaml
+tqdm
+setuptools<81
+
+# Installed separately by bootstrap.py (needs a special index / --no-deps):
+#   torch, torchaudio  -> versions + CPU/CUDA index chosen in config.json ("torch_profiles")
+#   demucs==4.0.1      -> installed with --no-deps because its metadata pins an old torchaudio

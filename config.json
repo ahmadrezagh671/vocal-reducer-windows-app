@@ -1,0 +1,33 @@
+{
+  "app_name": "Vocal Reducer App",
+  "python": {
+    "version": "3.12.8",
+    "installer_url": "https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe",
+    "min": [3, 10],
+    "max_exclusive": [3, 13]
+  },
+  "demucs": {
+    "package": "demucs==4.0.1",
+    "model": "htdemucs",
+    "two_stems": "vocals",
+    "shifts": 1,
+    "overlap": 0.25,
+    "segment": null,
+    "oom_retry_segment": 4,
+    "jobs": 0
+  },
+  "torch_profiles": {
+    "cpu":   { "torch": "2.5.1",       "torchaudio": "2.5.1",       "index": "https://download.pytorch.org/whl/cpu",   "cuda": null },
+    "cu121": { "torch": "2.5.1+cu121", "torchaudio": "2.5.1+cu121", "index": "https://download.pytorch.org/whl/cu121", "cuda": "12.1" },
+    "cu128": { "torch": "2.7.1+cu128", "torchaudio": "2.7.1+cu128", "index": "https://download.pytorch.org/whl/cu128", "cuda": "12.8" }
+  },
+  "ffmpeg": {
+    "urls": [
+      "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
+      "https://github.com/GyanD/codexffmpeg/releases/download/7.1.1/ffmpeg-7.1.1-essentials_build.zip",
+      "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip"
+    ]
+  },
+  "export": { "mp3_bitrate": "256k", "default_vocal_percent": 25, "sample_rate": 44100 },
+  "disk": { "setup_min_free_gb_cpu": 4, "setup_min_free_gb_gpu": 8 }
+}
